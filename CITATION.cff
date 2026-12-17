@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this reference taxonomy or WebMCP checklist, please cite it as below."
+title: "WebMCP and 25 AI Crawler robots.txt Readiness Reference Dataset (2026)"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: "CC-BY-4.0"
+url: "https://llmmonster.com/agent-check/"
+repository-code: "https://github.com/amosWeiskopf/webmcp-ai-crawler-readiness-2026"
+authors:
+  - family-names: "Weiskopf"
+    given-names: "Amos"
+    affiliation: "LLM Monster (Tevelis Limited)"
+keywords:
+  - WebMCP
+  - AI crawlers
+  - robots.txt
+  - llms.txt
+  - browser agents
+  - GEO
+  - AI search visibility

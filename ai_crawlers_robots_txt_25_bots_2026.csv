@@ -1,0 +1,26 @@
+user_agent_token,operator,crawler_class,functional_role,in_7_bot_agent_check,visibility_guidance,operator_reference_url
+OAI-SearchBot,OpenAI,search_bot,Index pages so an AI engine can quote them in answers,True,allow_for_ai_citations,https://platform.openai.com/docs/bots
+Claude-SearchBot,Anthropic,search_bot,Index pages so an AI engine can quote them in answers,True,allow_for_ai_citations,https://support.anthropic.com
+PerplexityBot,Perplexity,search_bot,Index pages so an AI engine can quote them in answers,True,allow_for_ai_citations,https://docs.perplexity.ai/guides/bots
+DuckAssistBot,DuckDuckGo,search_bot,Index pages so an AI engine can quote them in answers,False,allow_for_ai_citations,https://duckduckgo.com/duckduckgo-help-pages/results/duckassist/
+TavilyBot,Tavily,search_bot,Index pages so an AI engine can quote them in answers,False,allow_for_ai_citations,https://tavily.com
+YouBot,You.com,search_bot,Index pages so an AI engine can quote them in answers,False,allow_for_ai_citations,https://about.you.com/youbot/
+ChatGPT-User,OpenAI,user_fetcher,Fetch a page the moment a person asks an assistant about it,True,allow_for_live_browsing,https://platform.openai.com/docs/bots
+Claude-User,Anthropic,user_fetcher,Fetch a page the moment a person asks an assistant about it,True,allow_for_live_browsing,https://support.anthropic.com
+Perplexity-User,Perplexity,user_fetcher,Fetch a page the moment a person asks an assistant about it,False,allow_for_live_browsing,https://docs.perplexity.ai/guides/bots
+Gemini-Deep-Research,Google,user_fetcher,Fetch a page the moment a person asks an assistant about it,False,allow_for_live_browsing,https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers
+Google-Agent,Google,user_fetcher,Fetch a page the moment a person asks an assistant about it,False,allow_for_live_browsing,https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers
+Claude-Web,Anthropic,user_fetcher,Fetch a page the moment a person asks an assistant about it,False,allow_for_live_browsing,https://support.anthropic.com
+Amazonbot,Amazon,search_and_training,"One bot for both search answers and model training, so blocking it also blocks answer retrieval",False,tradeoff_blocking_hurts_answers,https://developer.amazon.com/support/amazonbot
+DeepSeekBot,DeepSeek,search_and_training,"One bot for both search answers and model training, so blocking it also blocks answer retrieval",False,tradeoff_blocking_hurts_answers,https://www.deepseek.com
+FacebookBot,Meta,search_and_training,"One bot for both search answers and model training, so blocking it also blocks answer retrieval",False,tradeoff_blocking_hurts_answers,https://developers.facebook.com/docs/sharing/bot/
+GPTBot,OpenAI,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://platform.openai.com/docs/bots
+ClaudeBot,Anthropic,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://support.anthropic.com
+Google-Extended,Google,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,True,optional_training_policy,https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers
+Applebot-Extended,Apple,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,True,optional_training_policy,https://support.apple.com/en-us/119829
+CCBot,Common Crawl,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://commoncrawl.org/ccbot
+Bytespider,ByteDance,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://www.bytedance.com
+Meta-ExternalAgent,Meta,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/
+cohere-ai,Cohere,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://cohere.com
+AI2Bot,Allen Institute for AI,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://allenai.org/crawler
+anthropic-ai,Anthropic,training_bot,Collect text to train foundation models; blocking is optional and separate from search answers,False,optional_training_policy,https://support.anthropic.com

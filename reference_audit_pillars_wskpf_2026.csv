@@ -1,0 +1,8 @@
+pillar_name,grade_weight_pct,sample_score_100,sample_grade,notes
+AI Readiness,25,65.6,C+,"187 pages read, 25/25 AI crawlers allowed, 16/22 AI technical checks passed, 177 pages missing Last-Modified"
+Technical Health,15,94.0,A,Template-deduplicated technical diagnostics
+Content Quality,15,92.3,A,"Average answer readiness 79/100, average citation readiness 53/100"
+Crawlability and Indexing,15,90.5,A,"Canonical, sitemap, robots.txt, and indexability hygiene"
+On-Page SEO,12,70.4,B-,"Titles, headings, metadata, and query alignment"
+Internal Links,10,68.5,C+,Crawl depth and internal equity distribution
+UX and Accessibility,8,96.9,A+,"Landmarks, ARIA labels, and usability checks"

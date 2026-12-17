@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "title": "WebMCP and 25 AI Crawler robots.txt Readiness Reference Dataset (2026)",
+    "publication_date": "2026-12-17",
+    "resource_type": {
+      "id": "dataset"
+    },
+    "description": "Open CC BY 4.0 reference taxonomy documenting the 25 AI crawler user-agent tokens evaluated in robots.txt audits (6 search bots, 6 user fetchers, 3 combined search and training bots, and 10 training bots), 5 WAF bot-challenge vendor gates (Cloudflare, PerimeterX, DataDome, Akamai, AWS WAF), 12 WebMCP and browser-agent readiness checks (navigator.modelContext, readOnlyHint, JSON schema, drop-in webmcp.js, Markdown survival ratio, semantic landmarks, ARIA labels, Schema.org JSON-LD, llms.txt, Last-Modified), and a 7-pillar reference audit breakdown from LLM Monster. Live tools: https://llmmonster.com/agent-check/ and https://llmmonster.com/what-it-checks/.",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Amos",
+          "family_name": "Weiskopf"
+        },
+        "affiliations": [
+          {
+            "name": "LLM Monster (Tevelis Limited)"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "version": "1.0.0",
+    "subjects": [
+      {
+        "subject": "WebMCP"
+      },
+      {
+        "subject": "AI crawlers"
+      },
+      {
+        "subject": "robots.txt"
+      },
+      {
+        "subject": "Generative Engine Optimization"
+      },
+      {
+        "subject": "Browser Agents"
+      },
+      {
+        "subject": "llms.txt"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://llmmonster.com/agent-check/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isderivedfrom"
+        }
+      },
+      {
+        "identifier": "https://llmmonster.com/what-it-checks/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isdocumentedby"
+        }
+      },
+      {
+        "identifier": "https://github.com/amosWeiskopf/webmcp-ai-crawler-readiness-2026",
+        "scheme": "url",
+        "relation_type": {
+          "id": "issupplementto"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "dataset_title": "WebMCP and 25 AI Crawler robots.txt Readiness Reference Dataset (2026)",
+  "version": "1.0.0",
+  "published_date": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "author": "Amos Weiskopf",
+  "organization": "LLM Monster (Tevelis Limited)",
+  "canonical_sources": {
+    "webmcp_agent_check": "https://llmmonster.com/agent-check/",
+    "what_the_scan_checks": "https://llmmonster.com/what-it-checks/",
+    "ai_recommendations_index": "https://llmmonster.com/ai-visibility/",
+    "agency_brand_preview": "https://llmmonster.com/agencies/try-your-brand/",
+    "free_gsc_ai_report": "https://llmmonster.com/tools/gsc-ai-report/"
+  },
+  "summary_counts": {
+    "total_ai_crawlers_tracked": 25,
+    "search_bots": 6,
+    "user_fetchers": 6,
+    "search_and_training_combined": 3,
+    "training_bots": 10,
+    "instant_agent_check_priority_bots": 7,
+    "waf_vendors_probed": 5,
+    "ai_technical_checks_in_full_audit": 22,
+    "reference_sample_domain": "wskpf.com",
+    "reference_sample_pages_read": 187,
+    "reference_sample_overall_score": 81.0,
+    "reference_sample_overall_grade": "B+"
+  },
+  "ai_crawlers": [
+    {
+      "user_agent_token": "OAI-SearchBot",
+      "operator": "OpenAI",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://platform.openai.com/docs/bots"
+    },
+    {
+      "user_agent_token": "Claude-SearchBot",
+      "operator": "Anthropic",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://support.anthropic.com"
+    },
+    {
+      "user_agent_token": "PerplexityBot",
+      "operator": "Perplexity",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://docs.perplexity.ai/guides/bots"
+    },
+    {
+      "user_agent_token": "DuckAssistBot",
+      "operator": "DuckDuckGo",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassist/"
+    },
+    {
+      "user_agent_token": "TavilyBot",
+      "operator": "Tavily",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://tavily.com"
+    },
+    {
+      "user_agent_token": "YouBot",
+      "operator": "You.com",
+      "crawler_class": "search_bot",
+      "functional_role": "Index pages so an AI engine can quote them in answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_ai_citations",
+      "operator_reference_url": "https://about.you.com/youbot/"
+    },
+    {
+      "user_agent_token": "ChatGPT-User",
+      "operator": "OpenAI",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://platform.openai.com/docs/bots"
+    },
+    {
+      "user_agent_token": "Claude-User",
+      "operator": "Anthropic",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://support.anthropic.com"
+    },
+    {
+      "user_agent_token": "Perplexity-User",
+      "operator": "Perplexity",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://docs.perplexity.ai/guides/bots"
+    },
+    {
+      "user_agent_token": "Gemini-Deep-Research",
+      "operator": "Google",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+    },
+    {
+      "user_agent_token": "Google-Agent",
+      "operator": "Google",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+    },
+    {
+      "user_agent_token": "Claude-Web",
+      "operator": "Anthropic",
+      "crawler_class": "user_fetcher",
+      "functional_role": "Fetch a page the moment a person asks an assistant about it",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "allow_for_live_browsing",
+      "operator_reference_url": "https://support.anthropic.com"
+    },
+    {
+      "user_agent_token": "Amazonbot",
+      "operator": "Amazon",
+      "crawler_class": "search_and_training",
+      "functional_role": "One bot for both search answers and model training, so blocking it also blocks answer retrieval",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "tradeoff_blocking_hurts_answers",
+      "operator_reference_url": "https://developer.amazon.com/support/amazonbot"
+    },
+    {
+      "user_agent_token": "DeepSeekBot",
+      "operator": "DeepSeek",
+      "crawler_class": "search_and_training",
+      "functional_role": "One bot for both search answers and model training, so blocking it also blocks answer retrieval",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "tradeoff_blocking_hurts_answers",
+      "operator_reference_url": "https://www.deepseek.com"
+    },
+    {
+      "user_agent_token": "FacebookBot",
+      "operator": "Meta",
+      "crawler_class": "search_and_training",
+      "functional_role": "One bot for both search answers and model training, so blocking it also blocks answer retrieval",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "tradeoff_blocking_hurts_answers",
+      "operator_reference_url": "https://developers.facebook.com/docs/sharing/bot/"
+    },
+    {
+      "user_agent_token": "GPTBot",
+      "operator": "OpenAI",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://platform.openai.com/docs/bots"
+    },
+    {
+      "user_agent_token": "ClaudeBot",
+      "operator": "Anthropic",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://support.anthropic.com"
+    },
+    {
+      "user_agent_token": "Google-Extended",
+      "operator": "Google",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+    },
+    {
+      "user_agent_token": "Applebot-Extended",
+      "operator": "Apple",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": true,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://support.apple.com/en-us/119829"
+    },
+    {
+      "user_agent_token": "CCBot",
+      "operator": "Common Crawl",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://commoncrawl.org/ccbot"
+    },
+    {
+      "user_agent_token": "Bytespider",
+      "operator": "ByteDance",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://www.bytedance.com"
+    },
+    {
+      "user_agent_token": "Meta-ExternalAgent",
+      "operator": "Meta",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+    },
+    {
+      "user_agent_token": "cohere-ai",
+      "operator": "Cohere",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://cohere.com"
+    },
+    {
+      "user_agent_token": "AI2Bot",
+      "operator": "Allen Institute for AI",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://allenai.org/crawler"
+    },
+    {
+      "user_agent_token": "anthropic-ai",
+      "operator": "Anthropic",
+      "crawler_class": "training_bot",
+      "functional_role": "Collect text to train foundation models; blocking is optional and separate from search answers",
+      "in_7_bot_agent_check": false,
+      "visibility_guidance": "optional_training_policy",
+      "operator_reference_url": "https://support.anthropic.com"
+    }
+  ],
+  "waf_vendors": [
+    {
+      "waf_vendor": "Cloudflare",
+      "agent_impact_summary": "Managed challenge, Turnstile, and Bot Fight Mode rules that can block headless AI fetchers even when robots.txt allows them"
+    },
+    {
+      "waf_vendor": "PerimeterX",
+      "agent_impact_summary": "HUMAN Security / PerimeterX behavioral challenge walls blocking automated browser agents"
+    },
+    {
+      "waf_vendor": "DataDome",
+      "agent_impact_summary": "Real-time bot detection interstitials and TLS fingerprint blocks affecting user fetchers"
+    },
+    {
+      "waf_vendor": "Akamai",
+      "agent_impact_summary": "Akamai Bot Manager edge blocks and sensor challenge headers"
+    },
+    {
+      "waf_vendor": "AWS WAF",
+      "agent_impact_summary": "AWS WAF Bot Control managed rule groups blocking non-browser AI user agents"
+    }
+  ],
+  "webmcp_checks": [
+    {
+      "check_id": "webmcp_model_context",
+      "pillar": "WebMCP Protocol",
+      "description": "Checks whether the page declares navigator.modelContext tools for browser agents",
+      "relevant_agents_or_engines": "Chrome WebMCP, OpenAI Operator, Anthropic Computer Use, Google Project Mariner"
+    },
+    {
+      "check_id": "webmcp_json_schema",
+      "pillar": "WebMCP Protocol",
+      "description": "Validates declared tool input JSON schemas so browser agents avoid guessing DOM clicks",
+      "relevant_agents_or_engines": "Chrome WebMCP, OpenAI Operator"
+    },
+    {
+      "check_id": "webmcp_readonly_hint",
+      "pillar": "WebMCP Protocol",
+      "description": "Checks readOnlyHint safety annotations on declared site tools",
+      "relevant_agents_or_engines": "Chrome WebMCP"
+    },
+    {
+      "check_id": "webmcp_dropin_manifest",
+      "pillar": "WebMCP Protocol",
+      "description": "Inspects real site routes (search, pricing, docs, catalogue, contact) to generate a read-only webmcp.js manifest",
+      "relevant_agents_or_engines": "Chrome WebMCP, browser agents"
+    },
+    {
+      "check_id": "robots_txt_7_agent_bots",
+      "pillar": "AI Bot and WAF Access",
+      "description": "Probes robots.txt allow/disallow directives for 7 priority AI search and user-fetcher bots",
+      "relevant_agents_or_engines": "ChatGPT, Claude, Perplexity, Gemini, Apple"
+    },
+    {
+      "check_id": "multi_vendor_waf_gates",
+      "pillar": "AI Bot and WAF Access",
+      "description": "Checks for Cloudflare, PerimeterX, DataDome, Akamai, and AWS WAF edge challenges",
+      "relevant_agents_or_engines": "All AI crawlers and browser agents"
+    },
+    {
+      "check_id": "markdown_survival_ratio",
+      "pillar": "Semantic Structure",
+      "description": "Measures clean Markdown content survival ratio after boilerplate removal to cut agent token cost",
+      "relevant_agents_or_engines": "Visual and DOM browser agents"
+    },
+    {
+      "check_id": "semantic_landmarks",
+      "pillar": "Semantic Structure",
+      "description": "Checks presence of <main> and <nav> HTML landmarks for reliable navigation",
+      "relevant_agents_or_engines": "Browser agents and screen readers"
+    },
+    {
+      "check_id": "aria_labels",
+      "pillar": "Semantic Structure",
+      "description": "Checks ARIA labels on interactive controls and forms",
+      "relevant_agents_or_engines": "DOM browser agents"
+    },
+    {
+      "check_id": "schema_org_jsonld",
+      "pillar": "Semantic Structure",
+      "description": "Validates structured Schema.org JSON-LD entity and offer markup",
+      "relevant_agents_or_engines": "AI search engines and browser agents"
+    },
+    {
+      "check_id": "llms_txt_presence",
+      "pillar": "AI Discovery Files",
+      "description": "Checks /llms.txt and /llms-full.txt validity and auto-generated storefront fallbacks",
+      "relevant_agents_or_engines": "ChatGPT, Claude, Perplexity, Gemini"
+    },
+    {
+      "check_id": "last_modified_header",
+      "pillar": "Freshness Signals",
+      "description": "Checks HTTP Last-Modified headers so AI crawlers detect updated pages cleanly",
+      "relevant_agents_or_engines": "AI search indexers"
+    }
+  ],
+  "reference_audit_pillars": [
+    {
+      "pillar_name": "AI Readiness",
+      "grade_weight_pct": 25,
+      "sample_score_100": 65.6,
+      "sample_grade": "C+",
+      "notes": "187 pages read, 25/25 AI crawlers allowed, 16/22 AI technical checks passed, 177 pages missing Last-Modified"
+    },
+    {
+      "pillar_name": "Technical Health",
+      "grade_weight_pct": 15,
+      "sample_score_100": 94.0,
+      "sample_grade": "A",
+      "notes": "Template-deduplicated technical diagnostics"
+    },
+    {
+      "pillar_name": "Content Quality",
+      "grade_weight_pct": 15,
+      "sample_score_100": 92.3,
+      "sample_grade": "A",
+      "notes": "Average answer readiness 79/100, average citation readiness 53/100"
+    },
+    {
+      "pillar_name": "Crawlability and Indexing",
+      "grade_weight_pct": 15,
+      "sample_score_100": 90.5,
+      "sample_grade": "A",
+      "notes": "Canonical, sitemap, robots.txt, and indexability hygiene"
+    },
+    {
+      "pillar_name": "On-Page SEO",
+      "grade_weight_pct": 12,
+      "sample_score_100": 70.4,
+      "sample_grade": "B-",
+      "notes": "Titles, headings, metadata, and query alignment"
+    },
+    {
+      "pillar_name": "Internal Links",
+      "grade_weight_pct": 10,
+      "sample_score_100": 68.5,
+      "sample_grade": "C+",
+      "notes": "Crawl depth and internal equity distribution"
+    },
+    {
+      "pillar_name": "UX and Accessibility",
+      "grade_weight_pct": 8,
+      "sample_score_100": 96.9,
+      "sample_grade": "A+",
+      "notes": "Landmarks, ARIA labels, and usability checks"
+    }
+  ]
+}

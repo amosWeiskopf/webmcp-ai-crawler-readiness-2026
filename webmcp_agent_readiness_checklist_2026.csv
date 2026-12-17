@@ -1,0 +1,13 @@
+check_id,pillar,description,relevant_agents_or_engines
+webmcp_model_context,WebMCP Protocol,Checks whether the page declares navigator.modelContext tools for browser agents,"Chrome WebMCP, OpenAI Operator, Anthropic Computer Use, Google Project Mariner"
+webmcp_json_schema,WebMCP Protocol,Validates declared tool input JSON schemas so browser agents avoid guessing DOM clicks,"Chrome WebMCP, OpenAI Operator"
+webmcp_readonly_hint,WebMCP Protocol,Checks readOnlyHint safety annotations on declared site tools,Chrome WebMCP
+webmcp_dropin_manifest,WebMCP Protocol,"Inspects real site routes (search, pricing, docs, catalogue, contact) to generate a read-only webmcp.js manifest","Chrome WebMCP, browser agents"
+robots_txt_7_agent_bots,AI Bot and WAF Access,Probes robots.txt allow/disallow directives for 7 priority AI search and user-fetcher bots,"ChatGPT, Claude, Perplexity, Gemini, Apple"
+multi_vendor_waf_gates,AI Bot and WAF Access,"Checks for Cloudflare, PerimeterX, DataDome, Akamai, and AWS WAF edge challenges",All AI crawlers and browser agents
+markdown_survival_ratio,Semantic Structure,Measures clean Markdown content survival ratio after boilerplate removal to cut agent token cost,Visual and DOM browser agents
+semantic_landmarks,Semantic Structure,Checks presence of <main> and <nav> HTML landmarks for reliable navigation,Browser agents and screen readers
+aria_labels,Semantic Structure,Checks ARIA labels on interactive controls and forms,DOM browser agents
+schema_org_jsonld,Semantic Structure,Validates structured Schema.org JSON-LD entity and offer markup,AI search engines and browser agents
+llms_txt_presence,AI Discovery Files,Checks /llms.txt and /llms-full.txt validity and auto-generated storefront fallbacks,"ChatGPT, Claude, Perplexity, Gemini"
+last_modified_header,Freshness Signals,Checks HTTP Last-Modified headers so AI crawlers detect updated pages cleanly,AI search indexers

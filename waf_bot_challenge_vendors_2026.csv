@@ -1,0 +1,6 @@
+waf_vendor,agent_impact_summary,probed_by_tool_url
+Cloudflare,"Managed challenge, Turnstile, and Bot Fight Mode rules that can block headless AI fetchers even when robots.txt allows them",https://llmmonster.com/agent-check/
+PerimeterX,HUMAN Security / PerimeterX behavioral challenge walls blocking automated browser agents,https://llmmonster.com/agent-check/
+DataDome,Real-time bot detection interstitials and TLS fingerprint blocks affecting user fetchers,https://llmmonster.com/agent-check/
+Akamai,Akamai Bot Manager edge blocks and sensor challenge headers,https://llmmonster.com/agent-check/
+AWS WAF,AWS WAF Bot Control managed rule groups blocking non-browser AI user agents,https://llmmonster.com/agent-check/
